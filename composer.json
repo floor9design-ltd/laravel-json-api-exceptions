@@ -1,7 +1,7 @@
 {
     "name": "floor9design/laravel-json-api-exceptions",
     "type": "library",
-    "description": "Add easy to use extensible JSON:API errors in the Laravel framework",
+    "description": "An easy to use extensible JSON:API errors in the Laravel framework",
     "keywords": [
         "floor9design",
         "jsonapi",
